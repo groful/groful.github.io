@@ -5,6 +5,7 @@ The studio website with animated artwork and links to its browser games.
 ## Files
 - `index.html` — the complete website. GitHub Pages uses this as the default page.
 - `README.md` — publishing notes.
+- `ads.txt` — Google AdSense authorized digital sellers file.
 
 ## Publish on GitHub Pages
 1. Upload both files to the root of your website repository.
