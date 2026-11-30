@@ -8,6 +8,7 @@ The official website for **Groful Game Studios** (`groful.github.io`), complete 
 - `terms.html` — Terms and Conditions covering acceptable use, intellectual property rights, and liability disclaimers.
 - `ads.txt` — Google AdSense authorized digital sellers file (`google.com, pub-5639644184822168, DIRECT, f08c47fec0942fa0`).
 - `README.md` — Setup and publishing notes.
+- `LICENSE` — All Rights Reserved copyright notice for GitHub.
 
 ## Publish on GitHub Pages
 1. Upload all 5 files (`index.html`, `privacy.html`, `terms.html`, `ads.txt`, and `README.md`) to the root of your `groful.github.io` repository.
