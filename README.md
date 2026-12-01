@@ -1,23 +1,34 @@
 # Groful Game Studios
 
-The official website for **Groful Game Studios** (`groful.github.io`), complete with browser game showcases, How-to-Play guides, full SEO configuration, Google AdSense integration, and required legal pages.
+The official website for **Groful Game Studios** (`https://groful.github.io/`). The site showcases four browser games, studio information, How-to-Play guides, a contact form, SEO metadata, Google Tag Manager, and Google AdSense configuration.
 
 ## Included Files
-- `index.html` — Main studio website with SEO meta tags, JSON-LD structured data, Google AdSense tags, About Us section, playable game cards with **How to Play** guides, Contact Us form, and footer links.
-- `privacy.html` — Google AdSense-compliant Privacy Policy (covering cookies, analytics, DoubleClick DART cookies, COPPA, GDPR/CCPA).
-- `terms.html` — Terms and Conditions covering acceptable use, intellectual property rights, and liability disclaimers.
-- `robots.txt` — Search engine crawler rules pointing to `sitemap.xml`.
-- `sitemap.xml` — XML sitemap listing all public pages for Google Search Console indexing.
-- `ads.txt` — Google AdSense authorized digital sellers file (`google.com, pub-5639644184822168, DIRECT, f08c47fec0942fa0`).
-- `LICENSE` — All Rights Reserved copyright notice for GitHub.
-- `README.md` — Setup, SEO, and publishing notes.
+
+- `index.html` — Main responsive studio website with embedded artwork, SEO metadata, structured data, game cards and How-to-Play guides, contact form, and footer links.
+- `privacy.html` — Privacy Policy describing site data, browser storage, contact messages, cookies, third-party advertising, and privacy choices.
+- `terms.html` — Terms & Conditions for website and game use.
+- `robots.txt` — Search crawler rules pointing to the sitemap.
+- `sitemap.xml` — Sitemap for the homepage and public legal pages.
+- `ads.txt` — Authorized digital sellers declaration for the configured AdSense publisher.
+- `LICENSE` — All Rights Reserved notice.
+- `README.md` — Project and publishing instructions.
+
+## Games Showcased
+
+1. APEX CAGE — testing project / prototype.
+2. Chai and Food Game — casual browser game.
+3. Impossible Circle of Life — interactive browser game.
+4. Sky Driving — driving browser game.
+
+The game artwork and studio logos are embedded in the HTML, so separate image files are not required for those assets. The games themselves are linked to their respective hosted game pages.
 
 ## Publish on GitHub Pages
-1. Upload all 8 files (`index.html`, `privacy.html`, `terms.html`, `robots.txt`, `sitemap.xml`, `ads.txt`, `LICENSE`, and `README.md`) to the root of your `groful.github.io` repository.
+
+1. Upload all eight files to the root of your `groful.github.io` repository.
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose your `main` branch and `/ (root)`, then click **Save**.
-5. Once live, verify:
+4. Choose the `main` branch and `/ (root)`, then save.
+5. After deployment, check these paths:
    - `https://groful.github.io/`
    - `https://groful.github.io/robots.txt`
    - `https://groful.github.io/sitemap.xml`
@@ -25,8 +36,6 @@ The official website for **Groful Game Studios** (`groful.github.io`), complete 
    - `https://groful.github.io/privacy.html`
    - `https://groful.github.io/terms.html`
 
-## Google Search Console Indexing
-1. Open [Google Search Console](https://search.google.com/search-console) and add `https://groful.github.io/` under **URL prefix**.
-2. Verify ownership using **Google Analytics** / **Google Tag Manager** (already installed in `<head>`) or the HTML tag method.
-3. Open **Sitemaps** in the left menu, enter `sitemap.xml`, and click **Submit**.
-4. Use **URL Inspection** on `https://groful.github.io/` and click **Request Indexing**.
+## Search Console
+
+Add `https://groful.github.io/` to Google Search Console, complete the ownership verification requested by Google, and submit `sitemap.xml`. Search indexing and AdSense approval are controlled by Google and are not guaranteed by including these files.
